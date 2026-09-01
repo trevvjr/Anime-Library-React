@@ -1,6 +1,6 @@
 Anime Library | React Application
 
-Anime Library is a responsive single-page application built with React that allows users to browse, search, filter, sort, and favorite anime through a dynamic library interface.
+Anime Library is a responsive application with a homepage, built with React that allows users to browse, search, filter, sort, and favorite anime through a dynamic library interface.
 
 The application uses AniList's GraphQL API to retrieve anime data and includes features such as live search, multiple sorting options, pagination, detailed anime pages, persistent favorites, and a dark/light theme toggle.
 
